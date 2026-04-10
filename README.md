@@ -31,3 +31,20 @@ git add .
 git commit -m "Initial commit"
 git remote add origin https://github.com/yourusername/counter-form-demo.git
 git push -u origin main
+
+# Usage Guidelines
+For running the Application start the development server: npm run dev
+Open your browser and navigate to: http://localhost:5173
+1. Using the Counter:
+Click the "+" button to increase the count
+Click the "-" button to decrease the count
+Click "Reset" to return count to zero
+The counter value persists while you interact with the form
+2. Using the Form
+Enter your name in the first input field
+Enter your email in the second input field
+Click the "Submit" button
+An alert will display:
+Current counter value
+Your entered name
+Your entered email
